@@ -1,0 +1,8 @@
+{
+  "build": 10,
+  "version": "0.1.10",
+  "file": "packs/star-pilot-10.pck",
+  "sha256": "ba0af4faed9e2c3cb8cbedc2868f8464a2895ccff78e96d8be306a8179cd4558",
+  "needs_app": 1,
+  "engine": "4.8"
+}
