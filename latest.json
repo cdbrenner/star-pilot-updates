@@ -1,8 +1,8 @@
 {
-  "build": 26,
-  "version": "0.1.26",
-  "file": "packs/star-pilot-26.pck",
-  "sha256": "c25c194d2979ab10226b6d94a3e86b4b44808e01fd2071a09301870f724e3055",
+  "build": 28,
+  "version": "0.1.28",
+  "file": "packs/star-pilot-28.pck",
+  "sha256": "ef774c887bba871148f9961d3f313d41e15c8911ea726477c1de65478aa6abbb",
   "needs_app": 2,
   "engine": "4.8"
 }
