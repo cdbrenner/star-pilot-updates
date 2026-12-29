@@ -1,8 +1,8 @@
 {
-  "build": 80,
-  "version": "0.1.80",
-  "file": "packs/star-pilot-80.pck",
-  "sha256": "ac49f9c5a96f1fff3cd6596838d7c55c0f822eae0fc8d0e7b1b74de4d21b5de8",
+  "build": 81,
+  "version": "0.1.81",
+  "file": "packs/star-pilot-81.pck",
+  "sha256": "8d9ea7cdc1597fc2f70a4322d0b1b73247f10023ada8e7841e2fd62ec9500f5c",
   "needs_app": 2,
   "engine": "4.8"
 }
