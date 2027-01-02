@@ -1,9 +1,9 @@
 {
-  "build": 1421,
-  "version": "0.1.1421",
-  "file": "packs/star-pilot-1421.pck",
-  "size": 4214504,
-  "sha256": "5340e417a980bd92147645601c75dcbca4d71e943495e5fafbf78de66d9259d5",
+  "build": 1429,
+  "version": "0.1.1429",
+  "file": "packs/star-pilot-1429.pck",
+  "size": 4214984,
+  "sha256": "051a7dba3029aeb66fb7ceb06a37328ade2d6ef6b02927925aa04f42accef6c1",
   "needs_app": 2,
   "engine": "4.8",
   "parts": [
@@ -11,9 +11,9 @@
       "name": "art",
       "title": "pictures",
       "spare": false,
-      "file": "parts/art-5b3aa4cf04d3.pck",
-      "size": 10964736,
-      "sha256": "5b3aa4cf04d3d4ea949892a4df9a1984e65fd446a3f740b02c90033418a6ce34"
+      "file": "parts/art-accc57c1e7ab.pck",
+      "size": 11005088,
+      "sha256": "accc57c1e7abe9887c0fef14a5833bb9aad809e4e51747600f5f3f89647d499a"
     },
     {
       "name": "characters",
@@ -99,9 +99,9 @@
       "name": "bodies-gromm",
       "title": "bodies",
       "spare": true,
-      "file": "parts/bodies-gromm-937052a8fac7.pck",
-      "size": 3935868,
-      "sha256": "937052a8fac742a644aaecfda1c9860be123d7f4d9556898a12bba63ef4009da"
+      "file": "parts/bodies-gromm-8985edfff7e7.pck",
+      "size": 3923772,
+      "sha256": "8985edfff7e74b500d808a60367ac4f786e8b547ef51c9eb5e9cb9066b1d4673"
     },
     {
       "name": "bodies-kharu",
