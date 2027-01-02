@@ -1,0 +1,219 @@
+{
+  "build": 1421,
+  "version": "0.1.1421",
+  "file": "packs/star-pilot-1421.pck",
+  "size": 4214504,
+  "sha256": "5340e417a980bd92147645601c75dcbca4d71e943495e5fafbf78de66d9259d5",
+  "needs_app": 2,
+  "engine": "4.8",
+  "parts": [
+    {
+      "name": "art",
+      "title": "pictures",
+      "spare": false,
+      "file": "parts/art-5b3aa4cf04d3.pck",
+      "size": 10964736,
+      "sha256": "5b3aa4cf04d3d4ea949892a4df9a1984e65fd446a3f740b02c90033418a6ce34"
+    },
+    {
+      "name": "characters",
+      "title": "models",
+      "spare": false,
+      "file": "parts/characters-080a596465eb.pck",
+      "size": 14411420,
+      "sha256": "080a596465eb0715592a279bc13be3a1a73d0c8e6880e6d49958fe3542eb22d0"
+    },
+    {
+      "name": "hall",
+      "title": "halls",
+      "spare": false,
+      "file": "parts/hall-af9a42f1f70d.pck",
+      "size": 13156844,
+      "sha256": "af9a42f1f70d5538c3999cf4c9e52c3a6f348b6616d897da56229c07db570c0c"
+    },
+    {
+      "name": "hulls",
+      "title": "ships",
+      "spare": false,
+      "file": "parts/hulls-fa174da89454.pck",
+      "size": 10160040,
+      "sha256": "fa174da894544d5be254e855137ffcf057e46e7a5d6650aaa66b559efe807100"
+    },
+    {
+      "name": "light",
+      "title": "light",
+      "spare": false,
+      "file": "parts/light-aa2bba283c5c.pck",
+      "size": 6621316,
+      "sha256": "aa2bba283c5ccce8be6178d2ae791e19029500dbf7115c04143fa451e885ec84"
+    },
+    {
+      "name": "light-camp",
+      "title": "light",
+      "spare": false,
+      "file": "parts/light-camp-b119423dee36.pck",
+      "size": 2099660,
+      "sha256": "b119423dee366d27e5462c4961dddbec244582841c5b1881d75b3d5d5116ef1c"
+    },
+    {
+      "name": "light-garden",
+      "title": "light",
+      "spare": false,
+      "file": "parts/light-garden-3982789c63e0.pck",
+      "size": 4602176,
+      "sha256": "3982789c63e0a7e83517492c3f48f220c4e624b19be6764c2a341a88faa290fd"
+    },
+    {
+      "name": "light-rock",
+      "title": "light",
+      "spare": false,
+      "file": "parts/light-rock-a43d2a2125f3.pck",
+      "size": 4650064,
+      "sha256": "a43d2a2125f3a2861a5e7f32a9fac264bd520cc9bab8a4c769467da8a9ee7220"
+    },
+    {
+      "name": "light-wheel",
+      "title": "light",
+      "spare": false,
+      "file": "parts/light-wheel-0e23281fe47c.pck",
+      "size": 5014716,
+      "sha256": "0e23281fe47c5ebdd70dfe142e99f23b38fa08699ff93e4b6a57539beb4a5747"
+    },
+    {
+      "name": "things",
+      "title": "things",
+      "spare": false,
+      "file": "parts/things-c66bb7718f52.pck",
+      "size": 5202440,
+      "sha256": "c66bb7718f529e1e4be7899923fe8aa1ec182d42aa756d8d242b2d5ab0ec0e7a"
+    },
+    {
+      "name": "bodies-decidua",
+      "title": "bodies",
+      "spare": true,
+      "file": "parts/bodies-decidua-b0c70fbfb41d.pck",
+      "size": 3718196,
+      "sha256": "b0c70fbfb41d5785fdf1bef271c73f5d40fa3b4ff3ab723bd29ae42e9ad73a38"
+    },
+    {
+      "name": "bodies-gromm",
+      "title": "bodies",
+      "spare": true,
+      "file": "parts/bodies-gromm-937052a8fac7.pck",
+      "size": 3935868,
+      "sha256": "937052a8fac742a644aaecfda1c9860be123d7f4d9556898a12bba63ef4009da"
+    },
+    {
+      "name": "bodies-kharu",
+      "title": "bodies",
+      "spare": true,
+      "file": "parts/bodies-kharu-27c9cbf6ab88.pck",
+      "size": 4226660,
+      "sha256": "27c9cbf6ab88d2f330d863056f1c8176ab102c84a977bd01babfb6bba421dafd"
+    },
+    {
+      "name": "bodies-kraah",
+      "title": "bodies",
+      "spare": true,
+      "file": "parts/bodies-kraah-f8f0db15a37d.pck",
+      "size": 4122628,
+      "sha256": "f8f0db15a37df1467768d1449f3e8011c2ee77ea559d20ac2060275c650d2df8"
+    },
+    {
+      "name": "bodies-nerali",
+      "title": "bodies",
+      "spare": true,
+      "file": "parts/bodies-nerali-e91820e436bb.pck",
+      "size": 3700684,
+      "sha256": "e91820e436bb0a9579f6e904bedce1ebd9343ab611502dd3254e7fdccf341b8c"
+    },
+    {
+      "name": "bodies-ondri",
+      "title": "bodies",
+      "spare": true,
+      "file": "parts/bodies-ondri-4269f6ddb0fc.pck",
+      "size": 4062372,
+      "sha256": "4269f6ddb0fce87eca1b8b80d2e3463a7d515a5c46b994ef9042a19b03ec2338"
+    },
+    {
+      "name": "bodies-tikki",
+      "title": "bodies",
+      "spare": true,
+      "file": "parts/bodies-tikki-d170c7b1ffa5.pck",
+      "size": 4030692,
+      "sha256": "d170c7b1ffa5368c08ea3e040fc64e295c644130cd1358a5a6335f53067090d9"
+    },
+    {
+      "name": "bodies-veil",
+      "title": "bodies",
+      "spare": true,
+      "file": "parts/bodies-veil-c4ad7ac6fec5.pck",
+      "size": 2619460,
+      "sha256": "c4ad7ac6fec54fd8119df55c6476d87e898bb6b88f7d5f03f20d5f2663f92483"
+    },
+    {
+      "name": "compared-strands",
+      "title": "models to compare",
+      "spare": true,
+      "file": "parts/compared-strands-b3371558369a.pck",
+      "size": 3641920,
+      "sha256": "b3371558369aa3d42ee35294430e5960763eca047a2d449487da03c8a99ce886"
+    },
+    {
+      "name": "compared-tvoj-blender",
+      "title": "models to compare",
+      "spare": true,
+      "file": "parts/compared-tvoj-blender-27796f09f626.pck",
+      "size": 8032836,
+      "sha256": "27796f09f6266c76637d7846a6cb1d286e9e15cb1cefb4581ab0198331346d8e"
+    },
+    {
+      "name": "compared-tvoj-max",
+      "title": "models to compare",
+      "spare": true,
+      "file": "parts/compared-tvoj-max-925458dcd588.pck",
+      "size": 4670180,
+      "sha256": "925458dcd588e447224ea146aab52bcceecf9588fe1e753b3fb64640c06e5c20"
+    },
+    {
+      "name": "compared-tvoj-max-1",
+      "title": "models to compare",
+      "spare": true,
+      "file": "parts/compared-tvoj-max-1-ce18eb6bf74c.pck",
+      "size": 3938412,
+      "sha256": "ce18eb6bf74c7ef50979d9d18b97c43a83371795976835dbe14df99816b15107"
+    },
+    {
+      "name": "compared-tvoj-max-2",
+      "title": "models to compare",
+      "spare": true,
+      "file": "parts/compared-tvoj-max-2-26a5f91cebbc.pck",
+      "size": 4150540,
+      "sha256": "26a5f91cebbcd41f73e3a85b57b586d1b1f5cdd1c892d8098995619c5e11eb02"
+    },
+    {
+      "name": "compared-tvoj-max-3",
+      "title": "models to compare",
+      "spare": true,
+      "file": "parts/compared-tvoj-max-3-39e66a774c86.pck",
+      "size": 4484492,
+      "sha256": "39e66a774c86a36d971db80e795dc0757781f1f2f805be8009104be79e0988b2"
+    },
+    {
+      "name": "compared-tvoj-meshy",
+      "title": "models to compare",
+      "spare": true,
+      "file": "parts/compared-tvoj-meshy-630434175f88.pck",
+      "size": 6845036,
+      "sha256": "630434175f885572363663723a9d4a05a964894845d20f91cf504b754fb6adb2"
+    },
+    {
+      "name": "compared-tvoj-tripo",
+      "title": "models to compare",
+      "spare": true,
+      "file": "parts/compared-tvoj-tripo-17ab8ef83af9.pck",
+      "size": 15536108,
+      "sha256": "17ab8ef83af9469f65cb1447df6da53656a115dd0fea5e57f9504f9898916864"
+    }
+  ]
+}
